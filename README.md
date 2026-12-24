@@ -18,7 +18,6 @@
   <img src="https://img.shields.io/badge/Hono-Cloudflare_Workers-1f4e79?style=flat-square&labelColor=17202a&logo=hono&logoColor=white" alt="Hono di Cloudflare Workers">
   <img src="https://img.shields.io/badge/PostgreSQL-Drizzle_ORM-1f4e79?style=flat-square&labelColor=17202a&logo=postgresql&logoColor=white" alt="PostgreSQL dengan Drizzle ORM">
   <img src="https://img.shields.io/badge/TypeScript-strict-1f4e79?style=flat-square&labelColor=17202a&logo=typescript&logoColor=white" alt="TypeScript strict">
-  <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-1f4e79?style=flat-square&labelColor=17202a" alt="Lisensi MIT"></a>
 </p>
 
 <p align="center">
@@ -127,4 +126,4 @@ bun run dev:web               # web di http://localhost:3000
 
 Menemukan angka yang keliru? Kirim kode program dan halaman PDF sumbernya ke support@jejakjanji.id.
 
-<p align="center">Dibuat untuk lomba Web In Action, MIA 2026. Dirilis dengan <a href="./LICENSE">lisensi MIT</a>.</p>
+<p align="center">Dibuat untuk lomba Web In Action, MIA 2026.</p>
