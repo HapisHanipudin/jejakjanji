@@ -58,12 +58,12 @@ Pengunjung tidak perlu akun, dan situs tidak memberi skor atau peringkat kepala 
 
 ```mermaid
 flowchart LR
+  csv["data/*.csv"] -->|seed| db[(PostgreSQL)]
   browser([Browser]) --> web
   subgraph workers [Cloudflare Workers]
     web["apps/web<br/>Next.js"] --> api["apps/api<br/>Hono"]
   end
-  api -->|Hyperdrive| db[(PostgreSQL)]
-  csv["data/*.csv"] -->|seed| db
+  api -->|Hyperdrive| db
   shared["packages/shared<br/>skema dan aturan data"] -.-> web
   shared -.-> api
 ```
