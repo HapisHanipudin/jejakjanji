@@ -58,14 +58,14 @@ Pengunjung tidak perlu akun, dan situs tidak memberi skor atau peringkat kepala 
 
 ```mermaid
 flowchart LR
-  csv["data/*.csv"] -->|seed| db[(PostgreSQL)]
-  browser([Browser]) --> web
+  shared["packages/shared<br/>skema dan aturan data"] -.-> web
+  shared -.-> api
   subgraph workers [Cloudflare Workers]
     web["apps/web<br/>Next.js"] --> api["apps/api<br/>Hono"]
   end
+  browser([Browser]) --> web
+  csv["data/*.csv"] -->|seed| db[(PostgreSQL)]
   api -->|Hyperdrive| db
-  shared["packages/shared<br/>skema dan aturan data"] -.-> web
-  shared -.-> api
 ```
 
 Browser tidak memanggil API langsung. `apps/web` mengambil data di server, lalu memeriksa setiap respons dengan skema zod dari `packages/shared`. Status bukti dihitung dari tabel `evidence` setiap kali dibaca, bukan disimpan sebagai kolom.
